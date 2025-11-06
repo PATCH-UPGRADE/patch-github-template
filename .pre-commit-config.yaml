@@ -1,0 +1,13 @@
+# This creates a pre-commit hook using https://pre-commit.com/
+# This will ensure code is properly linted and formatted before a developer is
+# able to make a commit
+#
+# You can skip runnig pre-commit hooks with `git commit --no-verify`
+
+
+repos:
+- repo: https://github.com/astral-sh/ruff-pre-commit
+  rev: v0.14.3
+  hooks:
+    - id: ruff-check
+    - id: ruff-format
