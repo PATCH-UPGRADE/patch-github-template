@@ -18,6 +18,7 @@ When working on any codebase within PATCH, follow these best practices:
 - Implement CI/CD pipelines (we recommend GitHub Actions)
     - Write tests!
 - Protect your main branch, require pull request approvals and status checks before merging
+- Use either MIT or BSD License, and do not include GPL or LGPL code or dependencies
 - Integrate linting/formatting/type-checking, and automated testing in your pipelines.
     - Consider using pre-commit hooks to make sure developers push formatted/linted code
 
